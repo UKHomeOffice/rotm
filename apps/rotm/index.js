@@ -7,7 +7,6 @@ const saveImage = require('./behaviours/save-image');
 const removeImage = require('./behaviours/remove-image');
 const unsetValue = require('./behaviours/unset-value');
 const checkDeviceType = require('./behaviours/check-device-type');
-const caseworkerEmailer = require('./behaviours/caseworker-email')(config.email);
 const referralEmailer = require('./behaviours/caseworker-email')(config.referrals);
 const checkReport = require('./behaviours/check-report');
 const reCaptcha = require('./behaviours/recaptcha');
@@ -114,7 +113,6 @@ module.exports = {
       behaviours: [
         require('hof').components.summary,
         'complete',
-        caseworkerEmailer,
         referralEmailer,
         checkReport,
         reCaptcha

@@ -141,7 +141,6 @@ Variable                       | Description
 SESSION_SECRET                 | 32 bytes value for encryption compatibility
 NOTIFY_KEY                     | Your GOV.UK notify key
 NOTIFY_TEMPLATE                | GOV.UK notify template ID for user authorisation email
-CASEWORKER_EMAIL               | Caseworker email
 REFERRALS_EMAIL                | Referrals email
 AWS_SECRET_ACCESS_KEY          | AWS Secret Access Key
 AWS_ACCESS_KEY_ID              | AWS Access Key ID
