@@ -95,6 +95,17 @@ github_app_token_secrets_hof: &github_app_token_secrets_hof
     from_secret: HOF_GH_APP_INSTALL_ID
 
 steps:
+
+- name: generate_github_app_token_for_clone
+  <<: *github_app_token_step
+  environment:
+    <<: *github_app_token_secrets_hof
+    OUTPUT_TOKEN_FILE: /root/.dockersock/github_app_token_for_clone.txt
+  when:
+    branch:
+      <<: *include_default_and_feature_branches
+    event: [push, pull_request]
+
   - name: clone_repos
     image: alpine/git
     environment:
