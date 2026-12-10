@@ -56,7 +56,7 @@ const getIPAddress = model => {
 
 module.exports = settings => {
   return Notify(Object.assign({}, settings, {
-    recipient: settings.caseworker,
+    recipient: settings.recipient,
     subject: (model, translate) => translate('email.caseworker.subject'),
     template: path.resolve(__dirname, '../emails/caseworker.html'),
     parse,

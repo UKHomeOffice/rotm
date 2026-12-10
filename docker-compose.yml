@@ -8,7 +8,6 @@ services:
       - TRANSPORT_IGNORE_TLS=true
       - TRANSPORT_HOST=maildev
       - TRANSPORT_PORT=25
-      - CASEWORKER_EMAIL=caseworker@gov.uk.test
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - SESSION_SECRET=test
@@ -44,4 +43,3 @@ services:
     ports:
       - "8000:80"
       - "25"
-
