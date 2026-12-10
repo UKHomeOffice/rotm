@@ -29,7 +29,6 @@ module.exports = {
   },
   email: {
     from: process.env.FROM_ADDRESS,
-    replyTo: process.env.REPLY_TO,
     region: process.env.EMAIL_REGION,
     transport: process.env.EMAIL_TRANSPORT,
     notifyApiKey: process.env.NOTIFY_KEY,
