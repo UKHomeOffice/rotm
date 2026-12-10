@@ -34,4 +34,3 @@ git -c credential.helper= clone --depth 1 --filter=blob:none --sparse \
   https://x-access-token@github.com/UKHomeOfficeForms/hof-services-config.git
 git -c credential.helper= -C hof-services-config sparse-checkout set \
   "${HOF_CONFIG#hof-services-config/}" infrastructure
-  
