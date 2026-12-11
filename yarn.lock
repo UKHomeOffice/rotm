@@ -530,10 +530,10 @@
   resolved "https://registry.yarnpkg.com/@eslint/js/-/js-8.57.1.tgz#de633db3ec2ef6a3c89e2f19038063e8a122e2c2"
   integrity sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==
 
-"@google-cloud/recaptcha-enterprise@^7.3.0":
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/@google-cloud/recaptcha-enterprise/-/recaptcha-enterprise-7.3.0.tgz#4e3a259a2c67a7a8784c4058dc199b6cc345ec85"
-  integrity sha512-41/EsSmqXa0NmX/hVeiTor1ErUJnntuhQCugPZjxeLMwSJ4k9NlQDx7TFAsR0tsgK/2nGw9oSQ6PQzkI2uXSgg==
+"@google-cloud/recaptcha-enterprise@^7.4.0":
+  version "7.4.0"
+  resolved "https://registry.yarnpkg.com/@google-cloud/recaptcha-enterprise/-/recaptcha-enterprise-7.4.0.tgz#622a587eda423a2fbb5606bfb7c150e773fed5c5"
+  integrity sha512-dKXt8WUpbcUIysvPOGVFwu1t8OUWWATf60ygLotj1tFm/BXmRbwvePwJB+r2f7cpjDZ37Fb58KL3532pBBMjYg==
   dependencies:
     google-gax "^6.0.0"
 
@@ -1771,10 +1771,10 @@ bowser@2.9.0:
   resolved "https://registry.yarnpkg.com/bowser/-/bowser-2.9.0.tgz#3bed854233b419b9a7422d9ee3e85504373821c9"
   integrity sha512-2ld76tuLBNFekRgmJfT2+3j5MIrP6bFict8WAIT3beq+srz1gcKNAdNKMqHqauQt63NmAa88HfP1/Ypa9Er3HA==
 
-bowser@^2.11.0, bowser@^2.14.1:
-  version "2.15.0"
-  resolved "https://registry.yarnpkg.com/bowser/-/bowser-2.15.0.tgz#b90065562e39c4e9915f777ceb37d800adee357e"
-  integrity sha512-xic6KSZglg/I4ymp45fdM4GWfYpBK79Fxd/TOvJktlaPgQqqDxvmGwOPZl2V0dyeS3Lj5c180bLhXF43iyAjZQ==
+bowser@^2.11.0, bowser@^2.15.1:
+  version "2.15.1"
+  resolved "https://registry.yarnpkg.com/bowser/-/bowser-2.15.1.tgz#49e2360a63ff006183c95d844bcaa42198a19f47"
+  integrity sha512-ma47ABeUiTsmG4McKDtGCgQSiTCatM97Mlbn13K42N1kPSFE14oN3WFMjtyL4KubhGvQTqYheKl4Qx2bJtMXLQ==
 
 brace-expansion@^1.1.7:
   version "1.1.21"
