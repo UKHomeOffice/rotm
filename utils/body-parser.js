@@ -1,5 +1,5 @@
 const Busboy = require('busboy');
-const bl = require('bl');
+const { buffer } = require('node:stream/consumers');
 
 module.exports = settings => {
   return function multipartBodyParser(req, res, next) {
@@ -13,6 +13,8 @@ module.exports = settings => {
       return next();
     }
     let busboy;
+    const pendingFiles = [];
+    let fileError;
     try {
       busboy = Busboy({
         headers: req.headers,
@@ -29,14 +31,8 @@ module.exports = settings => {
     });
     busboy.on('file', function (key, file, info) {
       const { filename, encoding, mimeType } = info;
-      file.pipe(bl(function (err, d) {
+      pendingFiles.push(buffer(file).then(d => {
         if (!(d?.length || filename)) { return; } // if no file passed, do nothing
-        if (err) {
-          const errorMessage = `Failed to process file during streaming operation: ${err}`;
-          req.log('error', errorMessage);
-          next(new Error(errorMessage));
-          return;
-        }
         const fileData = {
           data: file.truncated ? null : d,
           name: filename || null,
@@ -54,6 +50,10 @@ module.exports = settings => {
         } else {
           req.files[key] = fileData;
         }
+      }).catch(err => {
+        const errorMessage = `Failed to process file during streaming operation: ${err}`;
+        req.log('error', errorMessage);
+        fileError = fileError || new Error(errorMessage);
       }));
     });
     let error;
@@ -67,7 +67,8 @@ module.exports = settings => {
       if (error) { return; }
       req.log('debug', 'Finished form parsing');
       req.log('debug', req.body);
-      next();
+      // buffer() resolves asynchronously, so wait for every file before continuing
+      Promise.all(pendingFiles).then(() => next(fileError));
     });
     req.files = req.files || {};
     req.body = req.body || {};
