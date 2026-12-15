@@ -29,7 +29,7 @@ module.exports = {
   },
   feedbackUrl: process.env.FEEDBACK_URL,
   referrals: {
-    recipient: process.env.REFERRALS_EMAIL,
+    recipient: process.env.REFERRALS_EMAIL
   },
   hosts: {
     acceptanceTests: process.env.ACCEPTANCE_HOST_NAME || `http://localhost:${port}`
