@@ -66,7 +66,7 @@ sonar_scanner: &sonar_scanner
 
   github_app_token_step: &github_app_token_step
     pull: if-not-exists
-    image: alpine:3.21
+    image: alpine:3.25
     volumes:
       - name: dockersock
         path: /root/.dockersock

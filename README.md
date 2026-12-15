@@ -96,14 +96,14 @@ By following these steps, you should be able to run your application using a dev
 
 [Install Docker Compose](https://docs.docker.com/compose/install/)
 
-This option is useful for smoke testing or reproducing the full application stack behind the NGINX proxy, but is not recommended for day-to-day local development. The root [docker-compose.yml](docker-compose.yml) starts the application, Redis, MailDev and the NGINX proxy. The application image installs production dependencies using the frozen lockfile and starts the server without watching for source changes. For day-to-day development, use the [local installation](#install--run-the-application-locally) or [VS Code Dev Containers](#install--run-the-application-locally-with-vs-code-dev-containers) option instead.
+This option is useful for smoke testing or reproducing the full application stack behind the NGINX proxy, but is not recommended for day-to-day local development. The root [docker-compose.yml](docker-compose.yml) starts the application, Redis and the NGINX proxy. The application image installs production dependencies using the frozen lockfile and starts the server without watching for source changes. For day-to-day development, use the [local installation](#install--run-the-application-locally) or [VS Code Dev Containers](#install--run-the-application-locally-with-vs-code-dev-containers) option instead.
 
 Run the services locally with Docker Compose:
 ```bash
 $ docker compose up --build
 ```
 
-The application is available at `http://localhost:8080` and through the NGINX proxy at `http://localhost`. MailDev is available at `http://localhost:8000`.
+The application is available at `http://localhost:8080` and through the NGINX proxy at `http://localhost`.
 
 ### Google Cloud and reCAPTCHA access for local development
 
@@ -140,7 +140,7 @@ Variable                       | Description
 ---                            | ---
 SESSION_SECRET                 | 32 bytes value for encryption compatibility
 NOTIFY_KEY                     | Your GOV.UK notify key
-NOTIFY_TEMPLATE                | GOV.UK notify template ID for user authorisation email
+NOTIFY_TEMPLATE                | GOV.UK notify template ID
 REFERRALS_EMAIL                | Referrals email
 AWS_SECRET_ACCESS_KEY          | AWS Secret Access Key
 AWS_ACCESS_KEY_ID              | AWS Access Key ID

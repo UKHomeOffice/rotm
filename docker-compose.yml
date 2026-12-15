@@ -4,15 +4,9 @@ services:
     build: .
     environment:
       - NODE_ENV=development
-      - TRANSPORT_SECURE=false
-      - TRANSPORT_IGNORE_TLS=true
-      - TRANSPORT_HOST=maildev
-      - TRANSPORT_PORT=25
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - SESSION_SECRET=test
-      - FROM_ADDRESS=test@test.com
-      - EMAIL_TRANSPORT=smtp
     links:
       - redis
     ports:
@@ -37,9 +31,3 @@ services:
       - app
     volumes_from:
       - app
-
-  maildev:
-    image: djfarrelly/maildev
-    ports:
-      - "8000:80"
-      - "25"
