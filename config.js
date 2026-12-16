@@ -29,6 +29,8 @@ module.exports = {
   },
   feedbackUrl: process.env.FEEDBACK_URL,
   referrals: {
+    notifyApiKey: process.env.NOTIFY_KEY,
+    notifyTemplate: process.env.NOTIFY_TEMPLATE,
     recipient: process.env.REFERRALS_EMAIL
   },
   hosts: {
