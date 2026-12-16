@@ -2,14 +2,11 @@
 
 const proxyquire = require('proxyquire').noCallThru().noPreserveCache();
 const reCaptcha = require('../../../../apps/rotm/behaviours/recaptcha');
-const caseworkerEmailer = sinon.stub();
 const referralEmailer = sinon.stub();
-const caseworkerEmailFactory = sinon.stub()
-  .onFirstCall().returns(caseworkerEmailer)
-  .onSecondCall().returns(referralEmailer);
+const referralEmailFactory = sinon.stub().returns(referralEmailer);
 
 const app = proxyquire('../../../../apps/rotm', {
-  './behaviours/caseworker-email': caseworkerEmailFactory
+  './behaviours/caseworker-email': referralEmailFactory
 });
 
 describe('apps/rotm config', () => {
@@ -33,8 +30,8 @@ describe('apps/rotm config', () => {
     });
   });
 
-  it('should apply both email behaviours to the confirmation step', () => {
-    expect(app.steps['/check-your-report'].behaviours).to.include(caseworkerEmailer);
+  it('should apply only the referrals email behaviour to the confirmation step', () => {
     expect(app.steps['/check-your-report'].behaviours).to.include(referralEmailer);
+    expect(referralEmailFactory).to.have.been.calledOnce;
   });
 });

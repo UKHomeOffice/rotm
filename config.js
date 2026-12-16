@@ -27,20 +27,11 @@ module.exports = {
     host: process.env.REDIS_HOST,
     password: process.env.REDIS_PASSWORD
   },
-  email: {
-    from: process.env.FROM_ADDRESS,
-    replyTo: process.env.REPLY_TO,
-    region: process.env.EMAIL_REGION,
-    transport: process.env.EMAIL_TRANSPORT,
-    caseworker: process.env.CASEWORKER_EMAIL,
-    notifyApiKey: process.env.NOTIFY_KEY,
-    notifyTemplate: process.env.NOTIFY_TEMPLATE
-  },
   feedbackUrl: process.env.FEEDBACK_URL,
   referrals: {
-    caseworker: process.env.REFERRALS_EMAIL,
     notifyApiKey: process.env.NOTIFY_KEY,
-    notifyTemplate: process.env.NOTIFY_TEMPLATE
+    notifyTemplate: process.env.NOTIFY_TEMPLATE,
+    recipient: process.env.REFERRALS_EMAIL
   },
   hosts: {
     acceptanceTests: process.env.ACCEPTANCE_HOST_NAME || `http://localhost:${port}`
