@@ -10,5 +10,5 @@ jobs:
   auto-merge:
     uses: UKHomeOffice/hof-github-actions/.github/workflows/dependabot-auto-merge.yml@main
     secrets:
-      DEPENDABOT_APPROVER_APP_ID: ${{ secrets.DEPENDABOT_APPROVER_APP_ID }}
-      DEPENDABOT_APPROVER_PRIVATE_KEY: ${{ secrets.DEPENDABOT_APPROVER_PRIVATE_KEY }}
+      client-id: ${{ secrets.DEPENDABOT_CLIENT_ID }}
+      private-key: ${{ secrets.DEPENDABOT_PRIVATE_KEY }}
