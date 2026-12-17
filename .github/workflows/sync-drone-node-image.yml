@@ -1,8 +1,8 @@
 name: Sync hof-nodejs image in .drone.yml
 
-# pull_request_target is needed for access to Actions secrets on Dependabot PRs; PR code is only read, never executed.
+# Dependabot-triggered pull_request runs read secrets from the Dependabot secrets store.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
     paths:
       - Dockerfile
