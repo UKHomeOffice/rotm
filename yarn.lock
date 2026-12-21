@@ -531,12 +531,12 @@
   resolved "https://registry.yarnpkg.com/@eslint/js/-/js-8.57.1.tgz#de633db3ec2ef6a3c89e2f19038063e8a122e2c2"
   integrity sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==
 
-"@google-cloud/recaptcha-enterprise@^7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@google-cloud/recaptcha-enterprise/-/recaptcha-enterprise-7.4.0.tgz#622a587eda423a2fbb5606bfb7c150e773fed5c5"
-  integrity sha512-dKXt8WUpbcUIysvPOGVFwu1t8OUWWATf60ygLotj1tFm/BXmRbwvePwJB+r2f7cpjDZ37Fb58KL3532pBBMjYg==
+"@google-cloud/recaptcha-enterprise@^7.4.1":
+  version "7.4.1"
+  resolved "https://registry.yarnpkg.com/@google-cloud/recaptcha-enterprise/-/recaptcha-enterprise-7.4.1.tgz#42394ac7acbef35fdd579048cfffd97f57a422f2"
+  integrity sha512-vNJyPAnZG35vFtMYU5w9yH8YEC1fST19R8VslkfpPQZKlFYQfBRT5QhhskhJPNFU3/HkmJRSBrynbF8e4qC0nw==
   dependencies:
-    google-gax "^6.0.0"
+    google-gax "^6.18.1"
 
 "@grpc/grpc-js@^1.12.6":
   version "1.14.7"
@@ -3310,17 +3310,17 @@ google-auth-library@^11.3.1:
     google-logging-utils "^2.1.0"
     jws "^4.0.0"
 
-google-gax@^6.0.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/google-gax/-/google-gax-6.16.0.tgz#eb0c929cd9ee0cc0dacdabeb0827ab67a5ebf83c"
-  integrity sha512-qJz0RSuLgaPhiZDStTv04Q5MryjBNX6DJk7t3RlcOTHkLm3R3XxRhSjcSp1eDtU415IuBlV/bncyD5vnBFje1w==
+google-gax@^6.18.1:
+  version "6.18.1"
+  resolved "https://registry.yarnpkg.com/google-gax/-/google-gax-6.18.1.tgz#0e19bb81e50a3db5cc0d000d8b6696acb324ae54"
+  integrity sha512-lERnZaz76OyOK+B6BEvTyqqUJUKtR1i4ktKalY9QCfRbW1TmrT/SbbxNHMbzjLTRA3vGbzBeEGGb8PGD/FtXxg==
   dependencies:
     "@grpc/grpc-js" "^1.12.6"
     "@grpc/proto-loader" "^0.8.0"
     "@opentelemetry/api" "^1.9.0"
     duplexify "^4.1.3"
     google-auth-library "^11.3.1"
-    google-logging-utils "^2.1.0"
+    google-logging-utils "^2.3.0"
     node-fetch "^3.3.2"
     object-hash "^3.0.0"
     proto3-json-serializer "^4.1.0"
@@ -3331,6 +3331,11 @@ google-logging-utils@^2.1.0:
   version "2.1.1"
   resolved "https://registry.yarnpkg.com/google-logging-utils/-/google-logging-utils-2.1.1.tgz#126b54160cf6199276eb72e6c25b016da62bb2b9"
   integrity sha512-jYZOPMaRGS3Hldyudft6bdibW9ZWUKBkMdB2TeSETkV1c2T9TR4zxEWZETHv9xJ8KHr2hgkNLaSa8kcEcwlpeQ==
+
+google-logging-utils@^2.3.0:
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/google-logging-utils/-/google-logging-utils-2.4.0.tgz#c09ba6067200a7e4551f93809598a93d2c21ef3c"
+  integrity sha512-4HXp/fPuY9ikEz1oCZeYe8fPGvOo0jF9uB2SSSWsDCzHRUeZhTjmpHOHxxeH4V2LnKUFDeHmjYnmvQo+94XpMg==
 
 gopd@^1.0.1, gopd@^1.2.0:
   version "1.2.0"
